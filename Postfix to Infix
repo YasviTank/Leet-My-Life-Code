@@ -1,0 +1,13 @@
+class Solution:
+    def post_to_infix(self, post_exp: str) -> str:
+        stack = []
+
+        for char in post_exp:
+            if char.isalnum():
+                stack.append(char)
+            else:
+                right = stack.pop()
+                left = stack.pop()
+                stack.append(f"({left}{char}{right})")
+
+        return stack.pop()
