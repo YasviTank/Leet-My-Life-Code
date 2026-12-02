@@ -1,0 +1,22 @@
+class Solution:
+    def countSubstrings(self, s: str) -> int:
+        # Your code goes here
+        total = 0
+
+        for start in range(len(s)):
+            counts = [0] * 10
+            odd_count = 0
+
+            for end in range(start, len(s)):
+                letter = ord(s[end]) - ord("a")  # a → 0, b → 1, ...
+                counts[letter] += 1
+
+                if counts[letter] % 2 == 1:
+                    odd_count += 1
+                else:
+                    odd_count -= 1
+
+                if odd_count <= 1:
+                    total += 1
+
+        return total
