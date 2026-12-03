@@ -1,0 +1,15 @@
+class Solution:
+    def leaders(self, nums):
+        if not nums:
+            return []
+
+        greatest = nums[-1]
+        result = [greatest]
+
+        for i in range(len(nums) - 2, -1, -1):
+            if nums[i] > greatest:
+                result.append(nums[i])
+                greatest = nums[i]
+
+        result.reverse()
+        return result
