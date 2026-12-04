@@ -1,9 +1,5 @@
 class Solution(object):
     def generate(self, numRows):
-        """
-        :type numRows: int
-        :rtype: List[List[int]]
-        """
         triangle = []
 
         for row_index in range(numRows):
