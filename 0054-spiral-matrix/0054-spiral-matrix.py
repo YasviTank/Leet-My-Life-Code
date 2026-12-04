@@ -4,44 +4,32 @@ class Solution(object):
         :type matrix: List[List[int]]
         :rtype: List[int]
         """
-        if not matrix or not matrix[0]:
-            return []
-
-        m = len(matrix)
-        n = len(matrix[0])
         result = []
 
-        top = 0
-        bottom = m - 1
-        left = 0
-        right = n - 1
+        top, bottom = 0, len(matrix) - 1
+        left, right = 0, len(matrix[0]) - 1
 
         while top <= bottom and left <= right:
-            # top row
-            for i in range(left, right + 1):
-                result.append(matrix[top][i])
+            # Walk right across the top row
+            for col in range(left, right + 1):
+                result.append(matrix[top][col])
             top += 1
 
-            # right column
-            for i in range(top, bottom + 1):
-                result.append(matrix[i][right])
+            # Walk down the right column
+            for row in range(top, bottom + 1):
+                result.append(matrix[row][right])
             right -= 1
 
-            # bottom row (check if still valid)
+            # Walk left across the bottom row if a row remains
             if top <= bottom:
-                for i in range(right, left - 1, -1):
-                    result.append(matrix[bottom][i])
+                for col in range(right, left - 1, -1):
+                    result.append(matrix[bottom][col])
                 bottom -= 1
 
-            # left column (check if still valid)
+            # Walk up the left column if a column remains
             if left <= right:
-                for i in range(bottom, top - 1, -1):
-                    result.append(matrix[i][left])
+                for row in range(bottom, top - 1, -1):
+                    result.append(matrix[row][left])
                 left += 1
 
         return result
-
-
-
-
-                
