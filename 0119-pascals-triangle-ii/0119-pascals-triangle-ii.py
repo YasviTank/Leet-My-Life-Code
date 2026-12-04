@@ -1,19 +1,12 @@
-class Solution:
-    def getRow(self, rowIndex: int) -> List[int]:
-        
-        result = [[1]]
-        n = rowIndex + 1
+class Solution(object):
+    def getRow(self, rowIndex):
+        row = [1]
 
-        for i in range(1, n):
-            temp = [1]
-            for j in range(i-1):
-                temp.append(result[i-1][j] + result[i-1][j+1])
-            temp.append(1)
-        
+        for current_row in range(1, rowIndex + 1):
+            row.append(1)
 
-            result.append(temp)
-            
+            for col in range(current_row - 1, 0, -1):
+                row[col] += row[col - 1]
 
-        return result[-1]
-
+        return row
         
