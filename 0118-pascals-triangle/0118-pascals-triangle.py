@@ -1,14 +1,18 @@
-class Solution:
-    def generate(self, numRows: int) -> List[List[int]]:
-        result = [[1]]
-        n = numRows
+class Solution(object):
+    def generate(self, numRows):
+        """
+        :type numRows: int
+        :rtype: List[List[int]]
+        """
+        triangle = []
 
-        for i in range(1, n):
-            temp = [1]
-            for j in range(i-1):
-                temp.append(result[i-1][j] + result[i-1][j+1])
-            temp.append(1)
-            result.append(temp)
+        for row_index in range(numRows):
+            row = [1] * (row_index + 1)
 
-        return result
+            for col in range(1, row_index):
+                previous = triangle[row_index - 1]
+                row[col] = previous[col - 1] + previous[col]
 
+            triangle.append(row)
+
+        return triangle
