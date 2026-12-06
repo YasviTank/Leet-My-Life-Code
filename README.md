@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/YasviTank/leet_my_life_code/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/YasviTank/leet_my_life_code/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/YasviTank/leet_my_life_code/tree/master/0066-plus-one) |
+| [0073-set-matrix-zeroes](https://github.com/YasviTank/Leet-My-Life-Code/tree/master/0073-set-matrix-zeroes) |
 | [0084-largest-rectangle-in-histogram](https://github.com/YasviTank/leet_my_life_code/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/YasviTank/leet_my_life_code/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/YasviTank/leet_my_life_code/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/YasviTank/leet_my_life_code/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/YasviTank/leet_my_life_code/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/YasviTank/leet_my_life_code/tree/master/0049-group-anagrams) |
+| [0073-set-matrix-zeroes](https://github.com/YasviTank/Leet-My-Life-Code/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/YasviTank/leet_my_life_code/tree/master/0076-minimum-window-substring) |
 | [0128-longest-consecutive-sequence](https://github.com/YasviTank/Leet-My-Life-Code/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/YasviTank/leet_my_life_code/tree/master/0133-clone-graph) |
@@ -253,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/YasviTank/leet_my_life_code/tree/master/0036-valid-sudoku) |
 | [0048-rotate-image](https://github.com/YasviTank/Leet-My-Life-Code/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/YasviTank/leet_my_life_code/tree/master/0054-spiral-matrix) |
+| [0073-set-matrix-zeroes](https://github.com/YasviTank/Leet-My-Life-Code/tree/master/0073-set-matrix-zeroes) |
 | [0200-number-of-islands](https://github.com/YasviTank/leet_my_life_code/tree/master/0200-number-of-islands) |
 | [0498-diagonal-traverse](https://github.com/YasviTank/leet_my_life_code/tree/master/0498-diagonal-traverse) |
 | [0542-01-matrix](https://github.com/YasviTank/leet_my_life_code/tree/master/0542-01-matrix) |
