@@ -1,0 +1,61 @@
+# Maximum Number of Three-Letter Palindromes
+#
+# Difficulty: Easy
+# Topics: String, Hash Table, Greedy, Counting
+#
+# Problem Statement:
+#
+# Given a string S consisting of N lowercase English letters,
+# return the maximum number of three-letter palindromes that
+# can be constructed using the characters of S.
+#
+# A palindrome is a string that reads the same forward and
+# backward.
+#
+# Each character from S can be used at most once. You may
+# rearrange the characters in any order and are not required
+# to use all the characters.
+#
+# Example 1:
+# Input: S = "aaaabc"
+# Output: 2
+# Explanation: We can construct "aba" and "aca".
+#
+# Example 2:
+# Input: S = "xyvzwy"
+# Output: 1
+# Explanation: We can construct "yxy".
+#
+# Example 3:
+# Input: S = "dd"
+# Output: 0
+# Explanation: There are not enough characters to construct
+# a three-letter palindrome.
+#
+# Example 4:
+# Input: S = "fknfkn"
+# Output: 2
+# Explanation: We can construct "fnf" and "knk".
+#
+# Constraints:
+# - 1 <= S.length <= 50,000
+# - S consists only of lowercase English letters.
+
+def solution(S):
+    frequency = {}
+
+    # Count the frequency of each character
+    for char in S:
+        if char in frequency:
+            frequency[char] += 1
+        else:
+            frequency[char] = 1
+
+    # Count the number of identical pairs
+    pairs = 0
+
+    for count in frequency.values():
+        pairs += count // 2
+
+    # Consider both pairs and total available characters
+    return min(pairs, len(S) // 3)
