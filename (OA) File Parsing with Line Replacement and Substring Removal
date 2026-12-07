@@ -1,0 +1,154 @@
+# File Parsing with Line Replacement and Substring Removal
+#
+# Difficulty: Easy-Medium
+# Topics: String, File Handling, Text Processing
+#
+# Problem Statement:
+#
+# You are given four strings representing file paths:
+# - base_path
+# - fill_path
+# - remove_path
+# - output_path
+#
+# Your task is to process the contents of the input files
+# and generate a new output file.
+#
+# The files have the following properties:
+#
+# 1. The base file contains at least two non-empty lines
+#    and may contain empty lines.
+#
+# 2. The fill file contains exactly one line of text.
+#
+# 3. The remove file is either empty or contains exactly
+#    one line of text.
+#
+# Perform the following operations:
+#
+# 1. Count the total number of lines in the base file.
+#
+# 2. Count the number of empty lines in the base file.
+#    Lines containing only whitespace are considered empty.
+#
+# 3. Replace every empty line in the base file with the
+#    contents of the fill file.
+#
+# 4. If the remove file is not empty, remove all occurrences
+#    of its contents from each original non-empty line
+#    of the base file.
+#
+# 5. Preserve the original order of the lines.
+#
+# 6. Write the processed contents to the output file.
+#
+# The output file must begin with the following two lines:
+#
+# There are <number> lines in base file
+# There are <number> empty lines in base file
+#
+# These lines must be followed by the processed contents
+# of the base file.
+#
+# Example 1:
+#
+# Base file:
+# Hello
+# World!
+#
+# me!
+#
+#
+# Fill file:
+# from
+#
+# Remove file:
+# (empty)
+#
+# Output file:
+# There are 5 lines in base file
+# There are 2 empty lines in base file
+# Hello
+# World!
+# from
+# me!
+# from
+#
+# Example 2:
+#
+# Base file:
+# Hello
+# World!
+#
+# said John
+#
+# Where is John?
+#
+# Fill file:
+# dummy text
+#
+# Remove file:
+# John
+#
+# Output file:
+# There are 6 lines in base file
+# There are 2 empty lines in base file
+# Hello
+# World!
+# dummy text
+# said
+# dummy text
+# Where is ?
+#
+# Explanation:
+# The empty lines are replaced with "dummy text", and all
+# occurrences of "John" are removed from the original
+# non-empty lines.
+#
+# Constraints:
+# - The base file contains at least two non-empty lines.
+# - The fill file contains exactly one line.
+# - The remove file contains zero or one line.
+# - All occurrences of the removal substring must be removed.
+# - The original input files must not be modified.
+# - The output format must match the specified format exactly.
+# - Do not append an unnecessary trailing newline.
+# - The function does not need to return anything.
+
+
+def file_parser(base_path, fill_path, remove_path, output_path):
+
+    # Read the base file
+    with open(base_path, "r") as file:
+        lines = file.read().splitlines()
+
+    # Read the replacement text
+    with open(fill_path, "r") as file:
+        fill_text = file.read().rstrip("\n")
+
+    # Read the text to remove
+    with open(remove_path, "r") as file:
+        remove_text = file.read().rstrip("\n")
+
+    total_lines = len(lines)
+    empty_lines = 0
+    result = []
+
+    for line in lines:
+
+        # Check for empty or whitespace-only lines
+        if not line.strip():
+            empty_lines += 1
+            line = fill_text
+
+        # Remove all occurrences from non-empty base lines
+        elif remove_text:
+            line = line.replace(remove_text, "")
+
+        result.append(line)
+
+    # Create and write to the output file
+    with open(output_path, "w") as file:
+        file.write(f"There are {total_lines} lines in base\n")
+        file.write(f"There are {empty_lines} empty lines in base\n")
+        file.write("\n".join(result))
