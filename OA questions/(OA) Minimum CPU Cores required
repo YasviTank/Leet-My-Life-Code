@@ -1,0 +1,98 @@
+# Minimum CPU Cores Required
+#
+# Difficulty: Medium
+# Topics: Array, Sorting, Two Pointers, Greedy, Sweep Line
+#
+# Problem Statement:
+#
+# A CPU can run one process per core at any given time,
+# but it may have multiple cores.
+#
+# You are given two integer arrays, start and end, of
+# length n, where each process i:
+#
+# - Starts at time start[i].
+# - Ends at time end[i].
+# - Both start and end times are inclusive.
+#
+# Two processes overlap if they require a CPU core
+# at the same point in time.
+#
+# Return the minimum number of CPU cores required
+# so that all processes can run without conflict.
+#
+#
+# Example 1:
+# Input: start = [1, 3, 4], end = [3, 5, 6]
+# Output: 2
+#
+# Explanation:
+# Process 1 runs from time 1 to 3.
+# Process 2 runs from time 3 to 5.
+# Process 3 runs from time 4 to 6.
+#
+# Processes 1 and 2 overlap at time 3.
+# Process 3 can reuse the core occupied by process 1
+# after it finishes.
+# Therefore, a minimum of 2 cores is required.
+#
+#
+# Example 2:
+# Input: start = [1, 4, 7], end = [3, 6, 9]
+# Output: 1
+#
+# Explanation:
+# None of the processes overlap, so a single core
+# can execute all processes sequentially.
+#
+#
+# Example 3:
+# Input: start = [1, 2, 3], end = [5, 6, 7]
+# Output: 3
+#
+# Explanation:
+# All three processes are running simultaneously
+# at time 3. Therefore, three cores are required.
+#
+#
+# Example 4:
+# Input: start = [1, 2], end = [2, 3]
+# Output: 2
+#
+# Explanation:
+# Since both start and end times are inclusive,
+# the two processes overlap at time 2.
+#
+#
+# Constraints:
+# - 1 <= n <= 10^5
+# - len(start) == len(end) == n
+# - 1 <= start[i] <= end[i] <= 10^9
+
+
+def getMinCores(start, end):
+
+    # Sort start and end times independently
+    start.sort()
+    end.sort()
+
+    i = 0
+    j = 0
+    cores = 0
+    maxcores = 0
+    n = len(start)
+
+    while i < n:
+
+        # A new process starts before a core is freed
+        if start[i] <= end[j]:
+            cores += 1
+            maxcores = max(maxcores, cores)
+            i += 1
+
+        # A process finishes, freeing a core
+        else:
+            cores -= 1
+            j += 1
+
+    return maxcores
