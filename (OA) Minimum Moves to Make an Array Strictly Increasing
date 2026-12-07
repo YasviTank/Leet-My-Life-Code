@@ -1,0 +1,8 @@
+def solution(A):
+    moves = 0
+
+    for i in range(1, len(A)):
+        if A[i] <= A[i - 1]:
+            moves += 1
+
+    return moves
