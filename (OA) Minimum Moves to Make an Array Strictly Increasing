@@ -1,3 +1,67 @@
+# Minimum Segment Increments to Make Array Strictly Increasing
+#
+# Difficulty: Easy
+# Topics: Array, Greedy
+#
+# Problem Statement:
+#
+# You are given an integer array A of length N consisting
+# of positive integers.
+#
+# In one operation, you can choose any contiguous subarray
+# of A and a positive integer X, and increase every element
+# within that subarray by X.
+#
+# An array is considered strictly increasing if:
+#
+# A[i] < A[i + 1]
+#
+# for every valid index i.
+#
+# Return the minimum number of operations required to make
+# the array strictly increasing.
+#
+# Example 1:
+# Input: A = [4, 2, 4, 1, 3, 5]
+# Output: 2
+#
+# Explanation:
+#
+# Operation 1:
+# Choose the subarray [2, 4] and increase each element by 3.
+#
+# A = [4, 5, 7, 1, 3, 5]
+#
+# Operation 2:
+# Choose the subarray [1, 3, 5] and increase each element
+# by 8.
+#
+# A = [4, 5, 7, 9, 11, 13]
+#
+# The array is now strictly increasing.
+# The minimum number of operations is 2.
+#
+# Example 2:
+# Input: A = [3, 5, 7, 7]
+# Output: 1
+#
+# Explanation:
+# Increase the last element by 1.
+# A = [3, 5, 7, 8]
+#
+# Example 3:
+# Input: A = [1, 5, 6, 10]
+# Output: 0
+#
+# Explanation:
+# The array is already strictly increasing.
+#
+# Constraints:
+# - 1 <= A.length <= 100,000
+# - 1 <= A[i] <= 1,000,000,000
+# - Elements may exceed the original upper bound after
+#   performing an operation.
+
 def solution(A):
     moves = 0
 
