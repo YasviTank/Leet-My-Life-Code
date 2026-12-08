@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0748-largest-number-at-least-twice-of-others](https://github.com/YasviTank/leet_my_life_code/tree/master/0748-largest-number-at-least-twice-of-others) |
 | [0752-open-the-lock](https://github.com/YasviTank/leet_my_life_code/tree/master/0752-open-the-lock) |
 | [0853-car-fleet](https://github.com/YasviTank/leet_my_life_code/tree/master/0853-car-fleet) |
+| [0860-lemonade-change](https://github.com/YasviTank/Leet-My-Life-Code/tree/master/0860-lemonade-change) |
 | [0941-sort-array-by-parity](https://github.com/YasviTank/leet_my_life_code/tree/master/0941-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/YasviTank/leet_my_life_code/tree/master/0977-squares-of-a-sorted-array) |
 | [0978-valid-mountain-array](https://github.com/YasviTank/leet_my_life_code/tree/master/0978-valid-mountain-array) |
@@ -543,6 +544,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/YasviTank/leet_my_life_code/tree/master/0011-container-with-most-water) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/YasviTank/leet_my_life_code/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0455-assign-cookies](https://github.com/YasviTank/Leet-My-Life-Code/tree/master/0455-assign-cookies) |
+| [0860-lemonade-change](https://github.com/YasviTank/Leet-My-Life-Code/tree/master/0860-lemonade-change) |
 ## Enumeration
 |  |
 | ------- |
