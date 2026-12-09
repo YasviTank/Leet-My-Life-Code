@@ -69,7 +69,7 @@
 # - len(start) == len(end) == n
 # - 1 <= start[i] <= end[i] <= 10^9
 
-
+# Solution:
 def getMinCores(start, end):
 
     # Sort start and end times independently
