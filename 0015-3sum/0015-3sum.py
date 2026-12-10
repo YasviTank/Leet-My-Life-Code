@@ -1,5 +1,9 @@
-class Solution:
-    def threeSum(self, nums: list[int]) -> list[list[int]]:    
+class Solution(object):
+    def threeSum(self, nums):
+        """
+        :type nums: List[int]
+        :rtype: List[List[int]]
+        """  
         res = []
         nums.sort()
 
