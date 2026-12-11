@@ -1,0 +1,50 @@
+from typing import List
+
+class Solution:
+    """
+    Returns the index of the row
+    with the maximum number of 1s.
+    """
+    def row_with_max_1s(self, mat: List[List[int]]) -> int:
+        rows: int = len(mat)
+        cols: int = len(mat[0])
+
+        # Start from the top-right corner of the matrix.
+        row: int = 0
+
+        # This column pointer moves left whenever a better row is found.
+        col: int = cols - 1
+
+        # Store the row index that currently has the maximum number of 1s.
+        answer: int = -1
+
+        # Keep moving while the current cell stays inside the matrix.
+        while row < rows and col >= 0:
+            # A 1 means this row reaches at least this far left.
+            if mat[row][col] == 1:
+                answer = row
+                col -= 1
+            else:
+                # A 0 means this row cannot improve the current column position.
+                row += 1
+
+        return answer
+
+
+# Driver code starts
+def main() -> None:
+    mat: List[List[int]] = [
+        [0, 0, 1, 1],
+        [0, 1, 1, 1],
+        [0, 0, 0, 1]
+    ]
+
+    obj = Solution()
+    print(obj.row_with_max_1s(mat))
+
+
+if __name__ == "__main__":
+    main()
+
+# Time Complexity: O(M + N), M is the number of rows and N is the length of each row, because each move goes either one row down or one column left.
+# Space Complexity: O(1), because constant space is used.
