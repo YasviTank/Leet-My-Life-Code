@@ -1,0 +1,60 @@
+import sys
+
+class Solution:
+    # Function to find how many times a sorted array has been rotated using binary search
+    def findKRotation(self, nums: list[int]) -> int:
+        # Initialize the low pointer to the beginning
+        low = 0
+        # Initialize the high pointer to the end
+        high = len(nums) - 1
+        # Track the minimum value found, starting with a very large number
+        ans = sys.maxsize
+        # Track the index of the minimum value found
+        index = -1
+        
+        # Loop until the search space is exhausted
+        while low <= high:
+            # If the current search space is fully sorted
+            if nums[low] <= nums[high]:
+                # Check if the first element is the overall minimum
+                if nums[low] < ans:
+                    # Update the answer and index
+                    ans = nums[low]
+                    index = low
+                # Break early since the rest of the elements will only be larger
+                break
+                
+            # Calculate the middle point of the current search space
+            mid = low + (high - low) // 2
+            
+            # Check if the left half is sorted
+            if nums[low] <= nums[mid]:
+                # Check if the smallest element in the left half is a new minimum
+                if nums[low] < ans:
+                    # Update the index and the minimum value
+                    index = low
+                    ans = nums[low]
+                # Discard the left half and search the right half
+                low = mid + 1
+            # Otherwise, the right half must be sorted
+            else:
+                # Check if the smallest element in the right half is a new minimum
+                if nums[mid] < ans:
+                    # Update the index and the minimum value
+                    index = mid
+                    ans = nums[mid]
+                # Discard the right half and search the left half
+                high = mid - 1
+                
+        # Return the final index which represents the number of rotations
+        return index
+
+# driver code starts
+if __name__ == "__main__":
+    solution = Solution()
+    
+    nums = [4, 5, 6, 7, 0, 1, 2]
+    
+    result = solution.findKRotation(nums)
+    
+    print(result)
