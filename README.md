@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/YasviTank/Leet-My-Life-Code/tree/master/0455-assign-cookies) |
 | [0485-max-consecutive-ones](https://github.com/YasviTank/leet_my_life_code/tree/master/0485-max-consecutive-ones) |
 | [0498-diagonal-traverse](https://github.com/YasviTank/leet_my_life_code/tree/master/0498-diagonal-traverse) |
+| [0540-single-element-in-a-sorted-array](https://github.com/YasviTank/Leet-My-Life-Code/tree/master/0540-single-element-in-a-sorted-array) |
 | [0542-01-matrix](https://github.com/YasviTank/leet_my_life_code/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/YasviTank/Leet-My-Life-Code/tree/master/0560-subarray-sum-equals-k) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/YasviTank/leet_my_life_code/tree/master/0599-minimum-index-sum-of-two-lists) |
@@ -358,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/YasviTank/leet_my_life_code/tree/master/0209-minimum-size-subarray-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/YasviTank/leet_my_life_code/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/YasviTank/leet_my_life_code/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0540-single-element-in-a-sorted-array](https://github.com/YasviTank/Leet-My-Life-Code/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/YasviTank/Leet-My-Life-Code/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/YasviTank/leet_my_life_code/tree/master/1004-max-consecutive-ones-iii) |
 | [1468-check-if-n-and-its-double-exist](https://github.com/YasviTank/leet_my_life_code/tree/master/1468-check-if-n-and-its-double-exist) |
