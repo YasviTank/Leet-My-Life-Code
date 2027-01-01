@@ -1,0 +1,15 @@
+class Solution:
+    def maxProduct(self, nums):
+        currentmax = nums[0]
+        currentmin = nums[0]
+        maxp = nums[0]
+
+        for num in nums[1:]:
+            temp = currentmax
+
+            currentmax = max(num, currentmax*num, currentmin*num)
+            currentmin = min(temp*num, num, currentmin*num)
+
+            maxp = max(maxp, currentmax)
+
+        return maxp
